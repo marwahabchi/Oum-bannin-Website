@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- باش تكون الصفحة متجاوبة فالتليفونات -->
+  <title>Oumbanin - About Us</title> 
+  <style>
+    * {
+      margin: 0; 
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif; 
+    }
+
+    body {
+      background-image:url("BCK.png") ;
+    }
+
+    /* Navbar */
+    .navbar {
+      position: relative; 
+      top: 0;
+      left: 0;
+      width: 100%; 
+      padding: 15px 50px; 
+      display: flex; 
+      align-items: center; 
+      justify-content: space-between; 
+      background: transparent; 
+    }
+
+    .logo-container {
+      display: flex; 
+      align-items: center; 
+      font-weight: bold;
+      font-size: 20px; 
+      gap: 10px; 
+    }
+
+    .logo-img {
+      height: 120px;  
+      width: auto;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex; 
+      gap: 20px; 
+    }
+
+    .navbar ul li {
+      cursor: pointer; 
+      font-size: 20px; 
+      color: #444; 
+    }
+
+    .navbar .right {
+      display: flex; 
+      align-items: center; 
+      gap: 15px; 
+    }
+
+    .navbar .search {
+      padding: 7px 12px; 
+      border: 1px solid #ddd; 
+      border-radius: 20px; 
+      outline: none; 
+    }
+
+    .navbar .btn {
+      background: black;
+      color: white; 
+      padding: 8px 14px; 
+      border-radius: 8px; 
+      cursor: pointer; 
+      border: none; 
+    }
+
+    /* About Section */
+    .about-section {
+      padding: 50px 80px; 
+      display: flex; 
+      gap: 50px; 
+    }
+
+    .about-text {
+      flex: 1;
+    }
+
+    .about-text h1 {
+      font-size: 40px; 
+      font-weight: bold; 
+      margin-bottom: 15px;
+    }
+
+    .about-text p {
+      font-size: 15px; 
+      line-height: 1.6; 
+      color: #333; 
+      max-width: 500px; 
+    }
+
+    .about-images {
+      flex: 2; 
+      display: grid; 
+      grid-template-columns: repeat(4, 0.5fr);
+      grid-gap: 10px; 
+    }
+
+    .about-images img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px; 
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .about-section {
+        flex-direction: column;
+        padding: 30px;
+      }
+      .logo-img {
+        height: 70px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar"> 
+    <div class="logo-container"> 
+     <a href="service.html"><img  src="logo oumbanin.png" alt="logo" class="logo-img"></a> 
+    </div>
+    <ul class="nav-links" aria-hidden="false"> 
+        <a href="service.html"><li>Home</li></a>
+        <a href="sign.html"><li>sign up</li></a> 
+        <a href="log.html"><li>log in</li></a> 
+        <a href="about.html"><li>about us</li></a> 
+    </ul>
+    <div class="right"> 
+      <input type="text" placeholder="Search here..." class="search"> 
+      <button class="btn">Add Now</button>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section class="about-section"> 
+    <div class="about-text">
+      <h1>ABOUT US</h1>
+      <p>
+        At Oum Banin, we are dedicated to making education more accessible and convenient.
+We deliver a wide range of school essentials — from textbooks and notebooks to stationery and study supplies — directly to students, parents, and schools.
+Our mission is to provide a reliable and professional service where anyone can easily browse, choose, and order what they need. With a clean and user-friendly layout, finding the right educational materials has never been easier.
+
+Beyond just delivery, we believe in supporting students on their learning journey by ensuring quality products, affordable prices, and fast service. At Oum Banin, we don’t just sell supplies — we contribute to building brighter futures for the next generation.
+      </p>
+    </div>
+
+    <div class="about-images"> 
+      <img src="54efb04b9f00dc865fd576f5ef4a07f5.jpg" alt="img1"> 
+      <img src="6442bc4c5cb36ec1c9cbc96e8819e1da.jpg" alt="img2"> 
+      <img src="562bbb7cbad71430df8adc0e891a8092.jpg" alt="img3"> 
+      <img src="a454f9f70ea83a91cbabd835be6db7d2.jpg" alt="img4">
+    </div>
+  </section>
+
+</body>
+</html>

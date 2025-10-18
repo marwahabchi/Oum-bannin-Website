@@ -1,0 +1,211 @@
+<!DOCTYPE html> <!-- Cette ligne définit le type de fichier HTML -->
+<html lang="en"> <!-- Début de la page en anglais -->
+<head>
+  <meta charset="UTF-8"> <!-- Définir l'encodage du texte -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Pour rendre la page responsive -->
+  <title>Oumbanin - Sign Up</title> <!-- Titre de la page -->
+  <style>
+    * {
+      margin: 0; /* Supprimer les marges par défaut */
+      padding: 0; /* Supprimer les espacements internes par défaut */
+      box-sizing: border-box; /* Pour des mesures précises */
+      font-family: Arial, sans-serif; /* Police du texte */
+    }
+
+    body {
+      background: linear-gradient(to right, #fff, #fff8ef); /* Arrière-plan dégradé */
+      display: flex; /* Centrer le contenu */
+      flex-direction: column; /* En colonne */
+      align-items: center; /* Centrage horizontal */
+      justify-content: center; /* Centrage vertical */
+      min-height: 100vh; /* Prend toute la hauteur de la page */
+    }
+
+    /* Navbar */
+    .navbar {
+      position: relative; /* Position relative */
+      top: 0; left: 0;
+      width: 100%; /* Prend toute la largeur */
+      padding: 15px 50px; /* Espacement interne */
+      display: flex; /* Pour aligner les éléments en ligne */
+      align-items: center; /* Centrage vertical */
+      justify-content: space-between; /* Espacement entre les éléments */
+      background: transparent; /* Fond transparent */
+    }
+
+    .logo-container {
+      display: flex; /* Aligner texte et image */
+      align-items: center;
+      font-weight: bold; /* Texte en gras */
+      font-size: 20px;
+      gap: 10px; /* Espacement entre les éléments */
+    }
+
+    .logo-img {
+      height: 120px; /* Hauteur du logo */
+      width: auto; /* Largeur automatique */
+    }
+
+    .navbar ul {
+      list-style: none; /* Supprimer les puces */
+      display: flex; /* En ligne */
+      gap: 20px; /* Espacement entre les liens */
+    }
+
+    .navbar ul li {
+      cursor: pointer; /* Curseur en forme de main */
+      font-size: 15px;
+      color: #444;
+    }
+
+    .navbar .right {
+      display: flex;
+      align-items: center;
+      gap: 15px; /* Espacement entre la recherche et le bouton */
+    }
+
+    .navbar .search {
+      padding: 7px 12px; /* Espacement interne */
+      border: 1px solid #ddd; /* Bordure */
+      border-radius: 20px; /* Coins arrondis */
+      outline: none; /* Pas de contour */
+    }
+
+    .navbar .btn {
+      background: black; /* Couleur du bouton */
+      color: white; /* Texte en blanc */
+      padding: 8px 14px;
+      border-radius: 8px; /* Coins arrondis */
+      cursor: pointer;
+      border: none; /* Sans bordure */
+    }
+
+    /* Sign Up Form */
+    .signup-container {
+      margin-top: 80px; /* Espacement supérieur */
+      background: #fff; /* Fond blanc */
+      padding: 35px;
+      width: 100%;
+      max-width: 430px; /* Largeur maximale */
+      border-radius: 12px; /* Coins arrondis */
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.1); /* Ombre légère */
+      text-align: center; /* Centrer le texte */
+    }
+
+    .signup-container h2 {
+      margin-bottom: 25px;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .form-row {
+      display: flex; /* Aligner les champs en ligne */
+      gap: 10px; /* Espacement entre eux */
+      margin-bottom: 15px;
+    }
+
+    .form-row input {
+      flex: 1; /* Même largeur pour chaque champ */
+      min-width: 0;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      outline: none;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      outline: none;
+    }
+
+    body {
+      background-image: url("BCK.png"); /* Image d'arrière-plan */
+    }
+
+    .btn-order {
+      width: 100%;
+      padding: 12px;
+      background: #fbbf24; /* Couleur du bouton */
+      color: white;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-bottom: 15px;
+      font-size: 15px;
+      transition: 0.3s; /* Effet au survol */
+    }
+
+    .btn-order:hover {
+      background: #f59e0b; /* Couleur au survol */
+    }
+
+    .login-link {
+      font-size: 14px;
+    }
+
+    .login-link a {
+      text-decoration: none;
+      color: #0073ff; /* Bleu pour le lien */
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar"> <!-- Barre de navigation -->
+    <div class="logo-container"> <!-- Conteneur du logo -->
+      <a href="service.html"><img src="logo oumbanin.png" alt="logo" class="logo-img"></a> <!-- Logo -->
+    </div>
+    <ul class="nav-links" aria-hidden="false"> <!-- Liens de navigation -->
+        <a href="service.html"><li>Home</li></a>
+        <a href="sign.html"><li>sign up</li></a>
+        <a href="log.html"><li>log in</li></a>
+        <a href="about.html"><li>about us</li></a>
+    </ul>
+    <div class="right"> <!-- Zone recherche + bouton -->
+      <input type="text" placeholder="Search here..." class="search"> <!-- Barre de recherche -->
+      <button class="btn">Add Now</button> <!-- Bouton -->
+    </div>
+  </div>
+
+  <!-- Sign Up Box -->
+  <div class="signup-container"> <!-- Boîte d'inscription -->
+    <h2>Sign Up</h2> <!-- Titre -->
+
+    <div class="form-row"> <!-- Ligne des champs -->
+      <input type="text" placeholder="First Name"> <!-- Prénom -->
+      <input type="text" placeholder="Last Name"> <!-- Nom -->
+    </div>
+
+    <div class="form-group"> <!-- Champ email -->
+      <input type="email" placeholder="Email Address"> <!-- Email -->
+    </div>
+
+    <div class="form-row"> <!-- Ligne suivante -->
+      <input type="text" placeholder="Phone Number"> <!-- Téléphone -->
+      <input type="text" placeholder="Country"> <!-- Pays -->
+    </div>
+
+    <div class="form-row"> <!-- Mots de passe -->
+      <input type="password" placeholder="Password"> <!-- Mot de passe -->
+      <input type="password" placeholder="Repeat Password"> <!-- Confirmation -->
+    </div>
+
+    <button class="btn-order">ORDER NOW!</button> <!-- Bouton principal -->
+
+    <div class="login-link"> <!-- Lien vers login -->
+      Already have an account? <a href="login.html">Log In Here</a>
+    </div>
+  </div>
+
+</body>
+</html>

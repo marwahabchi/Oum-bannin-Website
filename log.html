@@ -1,0 +1,260 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head>
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oumbanin - Login</title> 
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box; 
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #fff, #fff8ef); 
+      display: flex; 
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh; 
+    }
+
+     /* Navbar */
+    .navbar {
+      position: relative; 
+      top: 0; left: 0;
+      width: 100%;
+      padding: 15px 50px; 
+      display: flex; 
+      align-items: center; 
+      justify-content: space-between; 
+      background: transparent;
+    }
+
+    .logo-container {
+      display: flex; 
+      align-items: center; 
+      font-weight: bold;
+      font-size: 20px;
+      gap: 10px; 
+    }
+
+    .logo-img {
+      height: 120px;  
+      width: auto;
+    }
+
+    .navbar ul {
+      list-style: none; 
+      display: flex;
+      gap: 20px; 
+    }
+
+    .navbar ul li {
+      cursor: pointer; 
+      font-size: 15px; 
+      color: #444;
+    }
+
+    body {
+      background-image:url("BCK.png") ; 
+    }
+
+    .navbar .right {
+      display: flex; 
+      align-items: center;
+      gap: 15px; 
+    }
+
+    .navbar .search {
+      padding: 7px 12px; 
+      border: 1px solid #ddd; 
+      border-radius: 20px; 
+      outline: none; 
+    }
+
+    .navbar .btn {
+      background: black; 
+      color: white;
+      padding: 8px 14px;
+      border-radius: 8px; 
+      cursor: pointer;
+      border: none; 
+    }
+
+    /* Login Form */
+    .login-container {
+      margin-top: 80px; 
+      background: #fff; 
+      padding: 35px; 
+      width: 330px; 
+      border-radius: 12px; 
+      box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+      text-align: center; 
+    }
+
+    .login-container h2 {
+      margin-bottom: 20px; 
+      font-size: 26px; 
+      font-weight: bold; 
+    }
+
+    .input-group {
+      margin-bottom: 15px; 
+      text-align: left; 
+    }
+
+    .input-group label {
+      font-size: 14px;
+      margin-bottom: 5px;
+      display: block; 
+    }
+
+    .input-group input {
+      width: 100%; 
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      outline: none;
+    }
+
+    .password-wrapper {
+      position: relative; 
+    }
+
+    .password-wrapper input {
+      width: 100%;
+      padding-right: 35px; 
+    }
+
+    .password-wrapper span {
+      position: absolute; 
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%); 
+      cursor: pointer; 
+    }
+
+    .options {
+      display: flex;
+      justify-content: space-between; 
+      align-items: center;
+      font-size: 13px;
+      margin-bottom: 15px;
+    }
+
+    .options a {
+      text-decoration: none;
+      color: #0073ff; 
+    }
+
+    .btn-login {
+      width: 100%;
+      padding: 12px;
+      background: black;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-bottom: 15px;
+      font-size: 15px;
+    }
+
+    .signup {
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .signup a {
+      text-decoration: none;
+      color: #0073ff;
+      font-weight: bold;
+    }
+
+    .social-login {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .social-login button {
+      flex: 1; 
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      background: white;
+      cursor: pointer;
+      font-size: 14px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+
+ <!-- Navbar -->
+  <div class="navbar">
+    <div class="logo-container">
+     <a href="service.html"><img  src="logo oumbanin.png" alt="logo" class="logo-img"></a>  
+    </div>
+    <ul class="nav-links" aria-hidden="false">
+        <a href="service.html"><li>Home</li></a>
+        <a href="sign.html"><li>sign up</li></a>
+        <a href="log.html"><li>log in</li></a>
+        <a href="about.html"><li>about us</li></a>
+    </ul>
+    <div class="right"> 
+      <input type="text" placeholder="Search here..." class="search">
+      <button class="btn">Add Now</button>
+    </div>
+  </div>
+
+  <!-- Login Box -->
+  <div class="login-container"> 
+    <h2>Log in</h2>
+
+    <div class="input-group">
+      <label>Email</label>
+      <input type="email" placeholder="Enter your Email"> 
+    </div>
+
+    <div class="input-group password-wrapper">
+      <label>Password</label>
+      <input type="password" id="password" placeholder="Enter your Password"> 
+      <span onclick="togglePassword()">👁</span> 
+    </div>
+
+    <div class="options">
+      <label><input type="checkbox"> Remember me</label> 
+      <a href="#">Forgot password?</a> 
+    </div>
+
+    <button class="btn-login">Sign In</button> 
+
+    <div class="signup">
+      Don’t have an account? <a href="sign.html">Sign Up</a> 
+    </div>
+
+    <p>Or With</p> 
+    <div class="social-login">
+      <button>Google</button> 
+      <button>Apple</button> 
+    </div>
+  </div>
+
+  <script>
+    function togglePassword() { 
+      let passwordField = document.getElementById("password"); 
+      if (passwordField.type === "password") {
+        passwordField.type = "text"; 
+      } else {
+        passwordField.type = "password"; 
+      }
+    }
+  </script>
+
+</body>
+</html>

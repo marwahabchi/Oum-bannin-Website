@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Textbooks & School Supplies — Mockup</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg: #fffaf0; 
+      --accent: #f7c531; 
+      --accent-dark: #f39f00; 
+      --muted: #777; 
+      --card-bg: #ffffff; 
+      --shadow: 0 10px 30px rgba(15,20,30,0.06); 
+      --radius: 18px;
+      --container: 1150px; 
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%} 
+     body {
+      background: linear-gradient(to right, #fff, #fff8ef); 
+      min-height: 100vh;
+    }
+     /*la navbar */
+    .navbar {
+      position: relative;
+      top: 0; 
+      left: 0;
+      width: 100%;
+      padding: 15px 50px; 
+      display: flex;
+      align-items: center;
+      justify-content: space-between; 
+      background: transparent; 
+    }
+
+    .logo-img {
+      height: 120px;  
+      width: auto; 
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex; 
+      gap: 20px; 
+    }
+
+    .navbar ul li {
+      cursor: pointer; 
+      font-size: 20px; 
+      color: #444; 
+    }
+     /*bck img*/
+     body {
+      background-image:url("BCK.png") ; 
+
+    }
+     /*search here*/
+    .navbar .search {
+      padding: 7px 12px; 
+      border: 1px solid #ddd; 
+      border-radius: 20px; 
+      outline: none; 
+    }
+    /*add NOW button*/
+    .navbar .btn {
+      background: black; 
+      color: white; 
+      padding: 8px 14px; 
+      border-radius: 8px; 
+      cursor: pointer; 
+      border: none; 
+    }
+    /* ---------- MAIN LAYOUT (Trend use) ---------- */
+    .wrap{
+      max-width:var(--container); 
+      margin:0 auto; 
+      padding:120px 24px 80px;
+      display:grid;
+      grid-template-columns: 1fr 540px; 
+      gap:40px;
+      align-items:center; 
+    }
+
+    /* HERO TEXT (left) */
+    .hero-left{
+      padding-right:12px; 
+    }
+    .eyebrow{font-size:13px;color:var(--muted);margin-bottom:12px}
+     .hero-title{
+      font-size:48px; 
+      line-height:1.02; 
+      font-weight:800;
+      margin-bottom:18px; 
+      color:#0b0b0b; 
+      letter-spacing:-0.5px;
+    }
+     /*find everything*/
+    .hero-sub{
+      color:var(--muted); 
+      max-width: 60%; 
+      margin-bottom:26px; 
+      font-size:15px; 
+      line-height:1.5; 
+    }
+     /*Buttons*/
+    .cta-row{
+      display:flex; 
+      gap:12px; 
+      align-items:center; 
+    }
+    .btn-primary{
+      background:var(--accent);
+      color:#fff; 
+      padding:12px 18px; 
+      border-radius:10px;
+      border:0;
+      font-weight:700; 
+      cursor:pointer; 
+      box-shadow: 0 6px 18px rgba(247,197,49,0.18); 
+    }
+    .btn-secondary{
+      background:transparent; 
+      border:1px solid rgba(15,20,30,0.06);
+      padding:10px 14px;
+      border-radius:10px; 
+      cursor:pointer;
+    }
+
+    /* HERO IMAGE (right) */
+     /*Trnd use*/
+    .hero-right{
+      position:relative; 
+    }
+     /*cadre blanc*/
+    .hero-card{
+      width:100%;
+      height:auto;
+      border-radius:22px; 
+      overflow:hidden; 
+      box-shadow: var(--shadow); 
+      background:linear-gradient(180deg,#f6fbff 0%, #fff 100%); 
+      padding:18px; 
+    }
+    .hero-img{
+      width:100%;
+      height:320px;
+      object-fit:cover;
+      border-radius:14px; 
+      display:block;
+    }
+    .badge-floating{
+      position:absolute; 
+      left:36%; 
+      bottom:30px; 
+      display:inline-block; 
+      background: linear-gradient(90deg,#ffd385,#ffb460); 
+      padding:8px 14px; 
+      border-radius:10px;
+      font-weight:700; 
+      box-shadow:0 10px 24px rgba(243,159,0,0.12); 
+    }
+
+    /* PRODUCTS */
+    .section{
+      margin-top:46px; 
+    }
+    .section h2{
+      font-size:22px; 
+      margin-bottom:18px; 
+      font-weight:700; 
+    }
+    .products-grid{
+      display:grid; 
+      grid-template-columns: repeat(5, 1fr); 
+      gap:22px; 
+      align-items:start; 
+    }
+    .product{
+      background:var(--card-bg); 
+      border-radius:14px;
+      padding:18px;
+      text-align:center; 
+      box-shadow: 0 6px 18px rgba(16,24,40,0.04);
+      transition:transform .18s ease, box-shadow .18s ease; 
+    }
+    
+    .product:hover{ transform: translateY(-8px); box-shadow: 0 18px 40px rgba(16,24,40,0.08) } 
+    .product img{ width:100%; height:120px; object-fit:contain; display:block; margin:0 auto 12px; } 
+    .p-title{ font-size:14px; font-weight:600; color:#222; margin-bottom:8px; min-height:38px } 
+    .p-meta{ color:var(--muted); font-size:13px; margin-bottom:12px } 
+    .p-price{ font-weight:800; color:#111; font-size:16px; margin-bottom:8px } 
+    .p-badge{ position:absolute; right:14px; top:14px; background:#ffe8b5; padding:6px 10px; border-radius:8px; font-weight:700; font-size:12px; }
+
+    /* responsive */
+    @media (max-width:1100px){
+      .wrap{ grid-template-columns: 1fr; padding:120px 20px 60px; }  
+      .hero-right{ order:-1; } 
+      .products-grid{ grid-template-columns: repeat(3, 1fr); } 
+    }
+    @media (max-width:720px){
+      .products-grid{ grid-template-columns: repeat(2, 1fr); gap:12px; } 
+      .hero-title{ font-size:34px } 
+      .hero-img{ height:220px } 
+      .search{ width:180px }
+    }
+    @media (max-width:440px){
+      .products-grid{ grid-template-columns: 1fr; }
+      .search{ display:none } 
+      .brand{ font-size:15px } 
+    }
+
+    .center{ text-align:center }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="logo-container">
+<a href="service.html"><img  src="logo oumbanin.png" alt="logo" class="logo-img"></a> 
+    </div>
+    <ul class="nav-links" aria-hidden="false">
+        <a href="service.html"><li>Home</li></a>
+        <a href="sign.html"><li>sign up</li></a>
+        <a href="log.html"><li>log in</li></a>
+        <a href="about.html"><li>about us</li></a>
+    </ul>
+    <div class="right">
+      <input type="text" placeholder="Search here..." class="search">
+      <button class="btn">Add Now</button>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <main class="wrap" role="main">
+    <!-- left: hero text -->
+    <section class="hero-left" aria-labelledby="hero-h">
+      <div class="eyebrow">— Back to school</div>
+      <h1 id="hero-h" class="hero-title">Textbooks, Notebooks, & School supplies</h1>
+      <p class="hero-sub">Find everything students need — textbooks, notebooks, stationery and more — presented in a clean shop layout so anyone can easily browse and order.</p>
+
+      <div class="cta-row" role="group" aria-label="Calls to action">
+        <button class="btn-primary" onclick="addSampleCart()">Add Low | Cart</button>
+        <button class="btn-secondary" onclick="explore()">Explore products</button>
+      </div>
+    </section>
+
+    <!-- right: hero image -->
+    <aside class="hero-right" aria-hidden="false">
+      <div class="hero-card">
+        <img class="hero-img" src="78cd2ddfd159e2b5b17dfb1fda7f6cd1.jpg" alt="desk with notebook and stationery">
+      </div>
+      <div class="badge-floating">Trend Use</div>
+    </aside>
+
+    <!-- PRODUCTS SECTION (below the hero area visually) -->
+    <div style="grid-column: 1 / -1; margin-top: 24px;">
+      <section class="section">
+        <h2>Products</h2>
+
+        <div class="products-grid" id="products">
+          <!-- product 1 -->
+          <div class="product" role="article">
+            <div style="position:relative">
+              <span class="p-badge" style="background:#edbfd1">Popular</span>
+              <img src="fc72eb93b4c7dcf64f906b40dbb203b2.jpg" alt="notebook">
+            </div>
+            <div class="p-title">Polock Notepaper Notebooks</div>
+            <div class="p-meta">Large collection • 6–49</div>
+            <div class="p-price">$29</div>
+            <button class="btn-secondary" onclick="addToCart('Polock Notepaper')">Add</button>
+          </div>
+
+          <!-- product 2 -->
+          <div class="product" role="article">
+            <div style="position:relative">
+              <span class="p-badge" style="background:#ffdfe0">New</span>
+              <img src="c137fa7d4ed5d65b287d05a7c57bc2c0.jpg" alt="notebook2">
+            </div>
+            <div class="p-title">Wooden Desk Notebook</div>
+            <div class="p-meta">Low inventory</div>
+            <div class="p-price">$20</div>
+            <button class="btn-secondary" onclick="addToCart('Wooden Desk Notebook')">Add</button>
+          </div>
+
+          <!-- product 3 -->
+          <div class="product" role="article">
+            <div style="position:relative">
+              <span class="p-badge" style="background:#f0f0f0">Bests</span>
+              <img src="e11e9aa472ec1989a2634ceaeebac564.jpg" alt="spiral notebook">
+            </div>
+            <div class="p-title">Braticuey Weldriop Notebooks</div>
+            <div class="p-meta">Popular choice</div>
+            <div class="p-price">$19</div>
+            <button class="btn-secondary" onclick="addToCart('Braticuey Notebook')">Add</button>
+          </div>
+
+          <!-- product 4 -->
+          <div class="product" role="article">
+            <div style="position:relative">
+              <span class="p-badge" style="background:#ffe8b5">Hot</span>
+              <img src="692488e44491da77923eb8ca163fa452.jpg" alt="notebook craft">
+            </div>
+            <div class="p-title">Cototien Spectators</div>
+            <div class="p-meta">Leather effect</div>
+            <div class="p-price">$40</div>
+            <button class="btn-secondary" onclick="addToCart('Cototien Notebook')">Add</button>
+          </div>
+
+          <!-- product 5 -->
+          <div class="product" role="article">
+            <div style="position:relative">
+              <span class="p-badge" style="background:#fff0b3">Choice</span>
+              <img src="59f427b76ce95f151538fee3fa3bb634.jpg" alt="blue notebook">
+            </div>
+            <div class="p-title">Markers</div>
+            <div class="p-meta">New arrivals</div>
+            <div class="p-price">$6.19</div>
+            <button class="btn-secondary" onclick="addToCart('School Servotes')">Add</button>
+          </div>
+
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <script>
+    function addToCart(name){
+      alert(name + " added to cart (demo)."); 
+    }
+    function addSampleCart(){
+      alert("Added sample bundle to cart (demo).");
+    }
+    function explore(){
+      document.getElementById('q').focus(); 
+    }
+
+    // small accessibility: pressing Enter in search shows an alert (demo)
+    document.getElementById('q').addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); alert("Search for: " + this.value); }
+    });
+    document.getElementById('addBtn').addEventListener('click', function(){ alert('Open add new product (demo)'); });
+  </script>
+
+</body>
+</html>
